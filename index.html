@@ -35,8 +35,8 @@ section{padding:calc(80*var(--s)) 0}
 /* шапка */
 header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:calc(68*var(--s));gap:calc(16*var(--s))}
-.logo{font-weight:700;color:var(--green);text-decoration:none;font-size:calc(18*var(--s))}
-.logo small{display:block;font-weight:500;color:var(--mute);font-size:calc(13*var(--s))}
+.logo{display:flex;align-items:baseline;flex-wrap:wrap;column-gap:calc(12*var(--s));font-weight:700;color:var(--green);text-decoration:none;font-size:calc(22*var(--s))}
+.logo small{display:block;padding-left:calc(12*var(--s));border-left:2px solid var(--line);font-weight:500;color:var(--mute);font-size:calc(16*var(--s))}
 nav{display:flex;gap:calc(26*var(--s))}
 nav a{text-decoration:none;color:var(--mute);font-weight:500;font-size:calc(15*var(--s))}
 nav a:hover{color:var(--green)}
@@ -108,8 +108,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:calc(12*var(--s));fl
   section{padding:56px 0}
   h2{font-size:28px}
   .hero .wrap,.about .wrap,.contact .wrap{grid-template-columns:1fr;gap:28px}
-  .hero .ph{order:-1;max-width:none;margin-top:16px}
-  .hero .ph img{max-height:none}
+  .hero .ph{order:-1;max-width:none;margin:16px 0 0}
+  .hero .wrap{gap:20px}
+  .hero .ph img{aspect-ratio:auto;height:min(36svh,300px);max-height:none;object-position:50% 30%}
   .lic{display:flex}
   .hero .txt{padding:8px 0 48px}
   .hero h1{font-size:34px}
@@ -118,7 +119,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:calc(12*var(--s));fl
   .call{display:flex;position:fixed;left:16px;right:16px;bottom:14px;z-index:30;box-shadow:0 8px 24px rgba(0,0,0,.25)}
   footer{padding-bottom:90px}
 }
-@media (max-width:420px){ .tel{font-size:15px} .logo small{display:none} }
+@media (max-width:600px){ header .wrap{height:auto;padding-top:10px;padding-bottom:10px} .logo{display:block;font-size:20px} .logo small{border:0;padding:0;font-size:14px;margin-top:2px} .tel{font-size:15px} }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -140,9 +141,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:calc(12*var(--s));fl
 <section class="hero">
   <div class="wrap">
     <div class="txt">
-      <span class="tag">Для дітей і дорослих</span>
       <h1>Сімейний лікар, хірург і УЗД <span>у Харкові</span></h1>
-      <p class="lead">Огляд, обстеження й план лікування за один візит. Без зайвих аналізів, довгих черг і походів по різних клініках.</p>
+      <p class="lead">Приймаю дітей і дорослих. Огляд, обстеження й план лікування за один візит. Без зайвих аналізів, довгих черг і походів по різних клініках.</p>
       <div class="acts">
         <a class="btn main" href="tel:+380981030099">Записатися на прийом</a>
         <a class="btn line" href="#services">Що я лікую</a>
