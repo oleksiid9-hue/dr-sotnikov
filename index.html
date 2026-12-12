@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сімейний лікар і хірург у Харкові — Віталій Сотников</title>
+<meta name="claude:search" content="Сайт-візитка сімейного лікаря, хірурга й лікаря УЗД у Харкові. Перший екран у світлих синіх кольорах з фото лікаря, ліцензією й кнопкою запису, далі картки послуг, розповідь про лікаря, кроки запису й контакти клініки. Схоже на односторінковий лендинг приватної клініки.">
+
+<meta name="description" content="Сімейний лікар, хірург і УЗД в одному кабінеті. Харків, проспект Героїв Харкова, 270В. Діти й дорослі, декларація НСЗУ, виїзд додому. Запис: 098 103 00 99.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --s:max(1px,min(calc(100vw / 1280),calc(100svh / 800)));
+  --bg:#ffffff; --soft:#eef3fa; --ink:#12233d; --mute:#4c5d75;
+  --green:#0e2a52; --green2:#1d5fd1; --cta:#1d5fd1; --cta-ink:#ffffff;
+  --line:#dbe4f0;
+  --edge:max(calc(20*var(--s)), calc((100vw - 1160*var(--s))/2));
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Onest,system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:calc(17*var(--s));line-height:1.55}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{line-height:1.15;font-weight:700;letter-spacing:-.01em}
+h2{font-size:calc(36*var(--s));margin-bottom:calc(14*var(--s))}
+.lead{color:var(--mute);max-width:60ch}
+.wrap{padding:0 var(--edge)}
+section{padding:calc(80*var(--s)) 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:calc(8*var(--s));height:calc(54*var(--s));padding:0 calc(26*var(--s));border-radius:calc(12*var(--s));font-weight:600;text-decoration:none;font-size:calc(17*var(--s));transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.12)}
+.btn.main{background:var(--cta);color:var(--cta-ink)}
+.btn.line{border:1.5px solid currentColor;color:var(--green)}
+
+/* шапка */
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:calc(68*var(--s));gap:calc(16*var(--s))}
+.logo{font-weight:700;color:var(--green);text-decoration:none;font-size:calc(18*var(--s))}
+.logo small{display:block;font-weight:500;color:var(--mute);font-size:calc(13*var(--s))}
+nav{display:flex;gap:calc(26*var(--s))}
+nav a{text-decoration:none;color:var(--mute);font-weight:500;font-size:calc(15*var(--s))}
+nav a:hover{color:var(--green)}
+.tel{font-weight:700;text-decoration:none;color:var(--green);white-space:nowrap}
+
+/* перший екран */
+.hero{background:var(--soft);color:var(--ink);padding:0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:calc(40*var(--s))}
+.hero .txt{padding:calc(70*var(--s)) 0 calc(70*var(--s))}
+.tag{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:99px;padding:calc(6*var(--s)) calc(14*var(--s));font-size:calc(14*var(--s));color:var(--green2);font-weight:600;margin-bottom:calc(20*var(--s))}
+.hero h1{font-size:calc(52*var(--s));margin-bottom:calc(18*var(--s))}
+.hero h1 span{color:var(--green2)}
+.hero .lead{font-size:calc(19*var(--s));margin-bottom:calc(30*var(--s));color:var(--mute)}
+.hero .acts{display:flex;gap:calc(12*var(--s));flex-wrap:wrap}
+.hero .btn.line{color:var(--green)}
+.facts{display:flex;gap:calc(28*var(--s));margin-top:calc(36*var(--s));flex-wrap:wrap}
+.facts div{font-size:calc(14*var(--s));color:var(--mute)}
+.facts b{display:block;font-size:calc(17*var(--s));color:var(--ink)}
+.hero .ph{max-width:calc(430*var(--s));justify-self:center;margin:calc(40*var(--s)) 0;border-radius:calc(24*var(--s));overflow:hidden;box-shadow:0 calc(20*var(--s)) calc(50*var(--s)) rgba(14,42,82,.16)}
+.hero .ph{width:100%}
+.hero .ph img{display:block;width:100%;height:auto;aspect-ratio:4/5;max-height:calc(100svh - 160*var(--s));object-fit:cover;object-position:50% 25%}
+.lic{display:inline-flex;align-items:center;gap:calc(12*var(--s));margin-top:calc(30*var(--s));background:#fff;border:1px solid var(--line);border-radius:calc(12*var(--s));padding:calc(12*var(--s)) calc(16*var(--s));font-size:calc(14*var(--s));color:var(--mute)}
+.lic b{color:var(--ink);font-size:calc(16*var(--s))}
+.lic svg{flex:none;width:calc(28*var(--s));height:calc(28*var(--s))}
+
+/* послуги */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(18*var(--s));margin-top:calc(36*var(--s))}
+.card{border:1px solid var(--line);border-radius:calc(16*var(--s));padding:calc(26*var(--s));background:#fff}
+.card h3{font-size:calc(20*var(--s));margin-bottom:calc(8*var(--s))}
+.card p{color:var(--mute);font-size:calc(15*var(--s))}
+.card .pr{margin-top:calc(14*var(--s));font-weight:700;color:var(--green2)}
+.card.dark{background:var(--green);color:#fff;border-color:var(--green)}
+.card.dark p{color:#c9d6ea}
+.card.dark .pr{color:#8fb6ff}
+
+/* про лікаря */
+.about{background:var(--soft)}
+.about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:calc(56*var(--s));align-items:center}
+.about img{border-radius:calc(18*var(--s));width:100%}
+.about ul{list-style:none;margin-top:calc(22*var(--s));display:grid;gap:calc(12*var(--s))}
+.about li{padding-left:calc(28*var(--s));position:relative}
+.about li:before{content:"";position:absolute;left:0;top:calc(9*var(--s));width:calc(14*var(--s));height:calc(8*var(--s));border-left:2.5px solid var(--green2);border-bottom:2.5px solid var(--green2);transform:rotate(-45deg)}
+
+/* як записатися */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(18*var(--s));margin-top:calc(32*var(--s))}
+.steps div{border-top:3px solid var(--green2);padding-top:calc(16*var(--s))}
+.steps b{display:block;font-size:calc(19*var(--s));margin-bottom:calc(6*var(--s))}
+.steps p{color:var(--mute);font-size:calc(15*var(--s))}
+
+/* контакти */
+.contact{background:var(--green);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:calc(48*var(--s));align-items:center}
+.contact .lead{color:#c9d6ea}
+.contact dl{margin:calc(26*var(--s)) 0 calc(30*var(--s));display:grid;gap:calc(14*var(--s))}
+.contact dt{font-size:calc(13*var(--s));color:#9fb4d4;text-transform:uppercase;letter-spacing:.06em}
+.contact dd{font-size:calc(19*var(--s));font-weight:600}
+.contact dd a{text-decoration:none}
+.contact .acts{display:flex;gap:calc(12*var(--s));flex-wrap:wrap}
+.contact .btn.line{color:#fff}
+.contact img{border-radius:calc(18*var(--s));width:100%}
+footer{padding:calc(26*var(--s)) 0;font-size:calc(14*var(--s));color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:calc(12*var(--s));flex-wrap:wrap}
+
+/* кнопка дзвінка на телефоні */
+.call{display:none}
+
+@media (max-width:900px){
+  nav{display:none}
+  section{padding:56px 0}
+  h2{font-size:28px}
+  .hero .wrap,.about .wrap,.contact .wrap{grid-template-columns:1fr;gap:28px}
+  .hero .ph{order:-1;max-width:none;margin-top:16px}
+  .hero .ph img{max-height:none}
+  .lic{display:flex}
+  .hero .txt{padding:8px 0 48px}
+  .hero h1{font-size:34px}
+  .hero .lead{font-size:17px}
+  .cards,.steps{grid-template-columns:1fr}
+  .call{display:flex;position:fixed;left:16px;right:16px;bottom:14px;z-index:30;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+  footer{padding-bottom:90px}
+}
+@media (max-width:420px){ .tel{font-size:15px} .logo small{display:none} }
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#">Віталій Сотников<small>сімейний лікар · хірург · УЗД</small></a>
+    <nav>
+      <a href="#services">Послуги</a>
+      <a href="#about">Про лікаря</a>
+      <a href="#how">Як записатися</a>
+      <a href="#contacts">Контакти</a>
+    </nav>
+    <a class="tel" href="tel:+380981030099">098 103 00 99</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="txt">
+      <span class="tag">Для дітей і дорослих</span>
+      <h1>Сімейний лікар, хірург і УЗД <span>у Харкові</span></h1>
+      <p class="lead">Огляд, обстеження й план лікування за один візит. Без зайвих аналізів, довгих черг і походів по різних клініках.</p>
+      <div class="acts">
+        <a class="btn main" href="tel:+380981030099">Записатися на прийом</a>
+        <a class="btn line" href="#services">Що я лікую</a>
+      </div>
+      <div class="facts">
+        <div><b>з 2012 року</b>практикую як лікар</div>
+        <div><b>Декларація НСЗУ</b>можна укласти зі мною</div>
+        <div><b>Виїзд додому</b>Харків і область</div>
+      </div>
+      <div class="lic">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#1d5fd1" stroke-width="1.6"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 11h7M9 14h7"/><circle cx="11" cy="18.5" r="1.6"/></svg>
+        <span><b>Ліцензія МОЗ України № 150329</b><br>на медичну практику, наказ від 27.09.2024</span>
+      </div>
+    </div>
+    <div class="ph"><img src="img/doctor-smile.jpg" alt="Лікар Віталій Сотников" width="1080" height="1350"></div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2>З чим можна звернутися</h2>
+    <p class="lead">Більшість питань вирішуємо прямо в кабінеті: огляд, УЗД, ЕКГ і експрес-аналізи на місці.</p>
+    <div class="cards">
+      <div class="card"><h3>Сімейний лікар</h3><p>Застуди, тиск, хронічні хвороби, довідки, направлення. Для дітей і дорослих.</p></div>
+      <div class="card"><h3>Хірург</h3><p>Огляд і консультація: рани, нагноєння, новоутворення на шкірі, болі в животі, видалення кліща.</p></div>
+      <div class="card"><h3>УЗД</h3><p>Ультразвукова діагностика одразу під час прийому, без окремого запису.</p></div>
+      <div class="card"><h3>ЕКГ і експрес-аналізи</h3><p>Перевірка серця й базові аналізи на місці, результат у той самий день.</p></div>
+      <div class="card"><h3>Декларація з лікарем</h3><p>Свій сімейний лікар, який знає вашу історію і на зв'язку, коли потрібна допомога.</p><p class="pr">Безкоштовно за програмою НСЗУ</p></div>
+      <div class="card dark"><h3>Виклик лікаря додому</h3><p>Коли висока температура, погане самопочуття або потрібен огляд літньої людини.</p><p class="pr">від 1 500 грн</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <img src="img/office.jpg" alt="Лікар Сотников у своєму кабінеті" width="900" height="736">
+    <div>
+      <h2>Віталій Сотников</h2>
+      <p class="lead">У 2012 році закінчив Харківський національний медичний університет. Пройшов інтернатуру з хірургії, згодом отримав спеціалізацію з сімейної медицини. У 2024 році відкрив власну клініку.</p>
+      <ul>
+        <li>Поєдную роботу сімейного лікаря, хірурга й лікаря УЗД</li>
+        <li>Шукаю причину скарги, а не лише знімаю симптоми</li>
+        <li>Призначаю тільки ті аналізи, які справді потрібні</li>
+        <li>Час прийому можна узгодити під ваш робочий графік</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <h2>Як записатися</h2>
+    <div class="steps">
+      <div><b>Зателефонуйте</b><p>098 103 00 99. Домовимось про зручний день і час.</p></div>
+      <div><b>Прийдіть на прийом</b><p>Огляд, а якщо треба, то УЗД, ЕКГ чи аналізи під час того самого візиту.</p></div>
+      <div><b>Отримайте план</b><p>Зрозумілі пояснення, призначення і зв'язок з лікарем після прийому.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contacts">
+  <div class="wrap">
+    <div>
+      <h2>Клініка доктора Сотникова</h2>
+      <p class="lead">Три хвилини пішки від кола тролейбуса №3.</p>
+      <dl>
+        <div><dt>Адреса</dt><dd>Харків, проспект Героїв Харкова, 270В</dd></div>
+        <div><dt>Телефон</dt><dd><a href="tel:+380981030099">0 (98) 103 00 99</a></dd></div>
+      </dl>
+      <div class="acts">
+        <a class="btn main" href="tel:+380981030099">Зателефонувати</a>
+        <a class="btn line" href="https://www.google.com/maps/search/?api=1&query=%D0%A5%D0%B0%D1%80%D0%BA%D1%96%D0%B2%2C+%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82+%D0%93%D0%B5%D1%80%D0%BE%D1%97%D0%B2+%D0%A5%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D0%B0+270%D0%92" target="_blank" rel="noopener">Як дійти на карті</a>
+      </div>
+    </div>
+    <img src="img/clinic.jpg" alt="Вхід до клініки доктора Сотникова" width="500" height="400">
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Клініка доктора Сотникова, Харків</span>
+    <a href="https://www.instagram.com/dr.sotnikov.vitalik/" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</footer>
+
+<a class="btn main call" href="tel:+380981030099">Зателефонувати лікарю</a>
+
+</body>
+</html>
